@@ -1,3 +1,7 @@
+* Mon Nov 30 2026 Hazel Caballero <hazel@sicura.us> - 1.1.1
+- Teach the bundled `resolv.aug` lens the `trust-ad` and `no-aaaa` options so
+  they can be parsed and set in `/etc/resolv.conf`
+
 * Thu Oct 08 2026 Steven Pritchard <steve@sicura.us> - 1.1.0
 - Add support for OpenVox 9
 - Update metadata.json dependency ranges from the Forge
